@@ -1,5 +1,8 @@
 Welcome to the learn wiki, presented by [Blazed Labs](https://blazedlabs.com/) and [Blazed Publishing](https://blazed.xyz/).
 
+## More Tutorials
+For more tutorials, check out our [Blazed City](https://blazed.city/) blog!
+
 # Get Involved
 If you would like to contribute to Blazed open source software, you are in luck, because this project is open source! We welcome all types of contributions, project management, development, and testing.
 
