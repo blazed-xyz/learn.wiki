@@ -535,3 +535,7 @@ class Car(Machine):
 		
 greenCar = Car()
 ```
+
+## Learning Resources
+- [Python Boilerplate](https://www.python-boilerplate.com/)
+- [Beginners Guide](https://wiki.python.org/moin/BeginnersGuide)
